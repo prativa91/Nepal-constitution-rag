@@ -12,7 +12,7 @@ st.set_page_config(
     layout="wide"
 )
 
-from retriever import generate_answer
+from src.retriever import generate_answer
 
 
 # ---------------- SESSION STATE ----------------
