@@ -1,0 +1,8 @@
+
+streamlit
+python-dotenv
+pypdf
+sentence-transformers
+pinecone
+google-genai
+numpy
